@@ -57,28 +57,28 @@ See the report for the motion-group breakdown, the sampling-step ablation, and a
 
 The same clip, side by side. **Base** is the original at 4 fps; the other three are interpolated up to 16 fps.
  
-<table>
-<tr>
-<td align="center">
-<b>Base</b> (4 fps)<br>
-<video src="https://github.com/SourabhVyas/Video-Inbetweening/raw/main/media/hold.mp4" controls muted loop width="100%"></video>
-</td>
-<td align="center">
-<b>Average</b> (16 fps)<br>
-<video src="https://github.com/SourabhVyas/Video-Inbetweening/main/media/average.mp4" controls muted loop width="100%"></video>
-</td>
-</tr>
-<tr>
-<td align="center">
-<b>UNet</b> (16 fps)<br>
-<video src="https://github.com/SourabhVyas/Video-Inbetweening/raw/main/media/unet.mp4" controls muted loop width="100%"></video>
-</td>
-<td align="center">
-<b>DiT-xattn</b> (16 fps)<br>
-<video src="https://github.com/SourabhVyas/Video-Inbetweening/raw/main/media/dit_xattn.mp4" controls muted loop width="100%"></video>
-</td>
-</tr>
-</table>
+Hold:
+
+
+https://github.com/user-attachments/assets/42f0de28-93c0-453f-811a-23981ee6c5fe
+
+Average:
+
+
+https://github.com/user-attachments/assets/5eb8afd8-31bc-45d6-bdf8-f9c8a3146b1c
+
+Unet:
+
+
+https://github.com/user-attachments/assets/dbdbcf29-8498-44d6-ba96-3bb3e594c272
+
+
+DiT:
+
+
+https://github.com/user-attachments/assets/baddf61f-9c29-4b56-badb-e5be0f3064f2
+
+
  
 If a player doesn't load, open the files directly: [Base](media/hold.mp4) · [Average](media/average.mp4) · [UNet](media/unet.mp4) · [DiT-xattn](media/dit_xattn.mp4)
  
