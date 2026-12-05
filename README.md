@@ -60,23 +60,28 @@ The same clip, side by side. **Base** is the original at 4 fps; the other three 
 Hold:
 
 
-https://github.com/user-attachments/assets/42f0de28-93c0-453f-811a-23981ee6c5fe
+https://github.com/user-attachments/assets/6a45f595-268b-42dd-8b5c-fe87d5c89d1d
+
+
 
 Average:
 
 
-https://github.com/user-attachments/assets/5eb8afd8-31bc-45d6-bdf8-f9c8a3146b1c
+https://github.com/user-attachments/assets/c0f7235b-365c-452b-b9ad-5fbb3ceac084
+
 
 Unet:
 
 
-https://github.com/user-attachments/assets/dbdbcf29-8498-44d6-ba96-3bb3e594c272
+https://github.com/user-attachments/assets/45aea99d-d96d-4278-a74b-3cae45ac45f8
+
 
 
 DiT:
 
 
-https://github.com/user-attachments/assets/baddf61f-9c29-4b56-badb-e5be0f3064f2
+https://github.com/user-attachments/assets/43eab517-949b-4083-954a-14a2eabbec5d
+
 
 
  
